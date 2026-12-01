@@ -8,7 +8,7 @@
     "url": "https://www.polarisintelligence.co/"
   },
   "homepage": "https://www.polarisintelligence.co/integrations/claude",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.polarisintelligence.co/integrations/claude",
   "supportUrl": "https://www.polarisintelligence.co/about#support",
   "privacyPolicyUrl": "https://www.polarisintelligence.co/privacy",
