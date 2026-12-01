@@ -1,0 +1,17 @@
+{
+  "name": "polaris-space-research",
+  "displayName": "Polaris Intelligence Research",
+  "version": "1.0.0",
+  "description": "Research the space industry with sourced Polaris records. Track changes in launch and spacecraft plans, compare launch schedules and prices, find satellite communications evidence, and analyze companies, procurement, and government programs.",
+  "author": {
+    "name": "Polaris Intelligence",
+    "url": "https://www.polarisintelligence.co/"
+  },
+  "homepage": "https://www.polarisintelligence.co/integrations/claude",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.polarisintelligence.co/integrations/claude",
+  "supportUrl": "https://www.polarisintelligence.co/about#support",
+  "privacyPolicyUrl": "https://www.polarisintelligence.co/privacy",
+  "termsOfServiceUrl": "https://www.polarisintelligence.co/terms",
+  "keywords": ["space industry", "satellites", "launch forecasts", "procurement", "market research"]
+}

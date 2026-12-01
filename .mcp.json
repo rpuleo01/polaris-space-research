@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "polaris-intelligence": {
+      "type": "http",
+      "url": "https://www.polarisintelligence.co/api/mcp"
+    }
+  }
+}

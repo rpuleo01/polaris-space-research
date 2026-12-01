@@ -1,0 +1,16 @@
+---
+name: polaris-subcontract-chains
+description: Trace reported government customer to prime contractor to subcontractor relationships, identify suppliers and explain subcontract values without double counting prime awards or inferring ownership.
+---
+
+# Subcontract chains
+
+Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md).
+
+Resolve named organizations and use `search_space_subcontracts` with prime, subcontractor, awarding organization or a known prime award ID. For an external award number or PIID, first call `search_government_contracts`, then pass the returned Polaris award UUID as `primeAwardId`. Use [Contracts and procurement](../polaris-contracts-procurement/SKILL.md) for award discovery. Try an established alternative spelling of a technical term if a narrow text search returns nothing; an empty keyword result is not absence of a supplier relationship.
+
+Present government customer, prime and subcontractor as different roles. Report date, currency, amount, work description and available parent-award context. Several reports can concern the same relationship or modifications. Record counts are not necessarily counts of independent contracts, and a supplier may itself be a prime elsewhere.
+
+Use returned primeAwards context when available: it provides the public parent amount, value basis and reported outlay separately from subcontract reports. An obligated amount is not an award ceiling; outlays are another measure. Do not omit these available figures merely because a separate text search did not find the parent.
+
+Do not add prime and subcontract amounts as total program spending or company revenue. Keep a partial page distinct from the full filtered result; paginate for complete supplier lists. An unpublished parent remains unavailable even if its subcontract is public; use the returned collection/source citation rather than inventing a prime detail page. A contract chain is not an ownership tree or a complete supply-chain map.
