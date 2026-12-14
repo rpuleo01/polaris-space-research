@@ -14,3 +14,9 @@ Lead with the available figures and what they describe. Preserve units, bounds, 
 Treat installed or reported operating capacity and expansion/design targets separately. Do not add a future total to the current total, convert a per-day figure to annual throughput without operating-day assumptions, or compare factories as equivalent when product envelopes or process stages differ. The typed contexts expose comparison eligibility and its reason; use that to qualify the business comparison rather than discuss schema mechanics. Uncertain validity does not erase a useful reported figure, but prevents calling it verified current output.
 
 Cite facility profiles and returned associated sources. A capability tag alone does not establish an instrument, license, performance figure or readiness. For location geography use [Launch infrastructure](../polaris-launch-infrastructure/SKILL.md).
+
+## Cross-site comparisons
+
+When available, use `compare_spacecraft_factories` separately for reported_operating_capacity, design_capacity and plan. For “above 100” set above to 100. It filters by a strict lower bound, so ranges crossing the threshold are inconclusive. Follow nextOffset and retain one row per distinct observation. Check operator, dates, product and process before naming a manufacturer. Rank only comparable observations sharing a nonempty comparison context. For demonstrated output require delivered or produced units in a dated interval. If only capacity is known, say so. Without the comparison tool use named facilities and state shortlist limits.
+
+Use `get_facility_assets` by facilityId to check equipment, installation dates, counting roles and lifecycle. Group by parent asset before counting independent lines. Treat analyst_estimate as a separate comparison basis. A bottleneck estimate requires cycle time, operating assumptions and compatible equipment.

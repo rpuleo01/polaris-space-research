@@ -16,3 +16,9 @@ Answer with customer, supplier, purpose, award date and value when available. Re
 Use hierarchy research for a corporate group request, but do not silently attribute every subsidiary’s contracts to the parent. Inspect exact supplier relationships and avoid double counting an award with multiple parties.
 
 Cite the individual award and available public procurement source. For award amendments or apparent duplicates, establish the scope before comparison. If an aggregate is requested and cannot be calculated over the complete award cohort, explain the specific limitation briefly and provide the supported award list.
+
+## Award concentration
+
+Use `summarize_government_contract_awards` when available to rank the whole filtered set. Resolve the awarding organization and set award dates explicitly. Show missing values and joint awards separately. Do not mix ceilings, obligations and face value. Use the matching award IDs with [Subcontract chains](../polaris-subcontract-chains/SKILL.md) for downstream suppliers.
+
+For concentration, use the same eligible monetary denominator and supplier scope throughout. Disclose missing values and joint awards. A top page alone cannot establish total market size.

@@ -1,6 +1,6 @@
 # Polaris Intelligence Research
 
-Research space companies, suppliers, spacecraft, launches, and government programs in Claude. Use 22 research skills to track forecast revisions, compare launch delays and prices, find satcom frequency evidence, and analyze procurement. The Polaris Intelligence connector provides read-only access to published research records and their source links.
+Research space companies, suppliers, spacecraft, launches, and government programs in Claude. Use 28 research skills to track forecast revisions, compare launch delays and prices, find satcom frequency evidence, and analyze procurement. The Polaris Intelligence connector provides read-only access to published research records and their source links.
 
 ## Get started
 
@@ -14,6 +14,12 @@ Research space companies, suppliers, spacecraft, launches, and government progra
 
 | Workflow | Try asking |
 | --- | --- |
+| Space programs | Which milestones has Artemis reached, and which are still planned? Link each to its evidence. |
+| National capabilities | Compare how Canada and Japan access human spaceflight. Which roles depend on partners? |
+| Government budgets | Which lunar programs received funding in the latest available NASA budget? Separate requests from enacted amounts. |
+| Commercial relationships | Which satellite operators have ordered spacecraft from Airbus? Distinguish customers from suppliers. |
+| Deployment history | Compare announced and actual OneWeb deployments by year. Which years have gaps in the forecast history? |
+| Satellite communications | Which operators have documented geostationary satellite positions over Europe? |
 | Forecast brief | What changed in the 2027 launch outlook this week? Show the previous and current windows and cite the sources. |
 | Launch diligence | How often did Electron fly after its first announced window? Give the measured cohort and two sourced examples. |
 | Satcom spectrum | Which European-operated systems have documented Ka-band user links? Separate reported, filed, and authorized evidence. |
@@ -23,6 +29,8 @@ Research space companies, suppliers, spacecraft, launches, and government progra
 Polaris also includes specialist skills for company and supplier discovery, ownership and corporate heritage, financial statements and segments, facility capacity, remote sensing, spacecraft fleets, patents, launch infrastructure, and national programs and budgets.
 
 ## Data and access
+
+Private notes and team workspaces are excluded.
 
 The plugin bundles Markdown research instructions and a reference to the Polaris connector. When Claude uses the connector, it sends structured research requests such as search terms, dates, and filters to `www.polarisintelligence.co`. Requests can include text from your question. Polaris returns research records and source URLs. Claude may consult a relevant source when the available records leave a material gap.
 

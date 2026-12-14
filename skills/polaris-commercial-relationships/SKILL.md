@@ -1,0 +1,14 @@
+---
+name: polaris-commercial-relationships
+description: Trace customers, suppliers, investors, competitors and partners across organizations and identify common counterparties with dated evidence.
+---
+
+# Commercial relationship intelligence
+
+Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md). Use only tools available in this connection. State any material evidence gap.
+
+Resolve the organizations before calling `get_commercial_relationships` for each orgId. For customer_of the source buys from the target. Use incoming for customers of a supplier and outgoing for its own suppliers. For investor_in the source invests in the target. Search both directions for partnerships and competition. Keep the reported type and evidence date.
+
+Follow nextOffset for each organization. Intersect canonical counterparty IDs for shared-customer questions. Deduplicate repeated claims and give the denominator for any share. Separate corroborated claims from repeated mentions. Cite party profiles for identity and use `get_evidence` with supported organization targets for underlying claims when available. Describe unsupported details as unknown.
+
+A snapshot cannot establish ongoing contracts, transaction values, dependence or ownership. Cross-check public awards with [Procurement](../polaris-contracts-procurement/SKILL.md) and control with [Hierarchy](../polaris-organization-hierarchy/SKILL.md). Never transfer subsidiary relationships to a parent without qualification.

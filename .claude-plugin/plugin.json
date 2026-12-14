@@ -1,8 +1,8 @@
 {
   "name": "polaris-space-research",
   "displayName": "Polaris Intelligence Research",
-  "version": "1.0.0",
-  "description": "Research the space industry with sourced Polaris records. Track changes in launch and spacecraft plans, compare launch schedules and prices, find satellite communications evidence, and analyze companies, procurement, and government programs.",
+  "version": "1.4.0",
+  "description": "Trace space programs from funding to milestones, compare national capabilities and satellite fleets, and research suppliers, contracts, launch schedules and prices with sourced Polaris records.",
   "author": {
     "name": "Polaris Intelligence",
     "url": "https://www.polarisintelligence.co/"

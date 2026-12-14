@@ -16,3 +16,5 @@ Equal duplicate values have already collapsed. A conflicting-values result has n
 Cite the returned organization records and identify filing/accession context when useful. Filing identifiers are provenance locators, not permission to invent a document URL. Combine with [Organization assessment](../polaris-organization-assessment/SKILL.md) for business interpretation; financial outcomes alone do not establish technical capability or future investment returns.
 
 For business-unit or geographic breakdowns, load [Financial segments](../polaris-financial-segments/SKILL.md) and use its period/dimension workflow rather than inferring a segment from a consolidated total.
+
+For consolidated periods use `get_interim_financials` per orgId and fiscalYear with quarter, half_year or nine_months. Check actual start and end dates and accession numbers. Compare discrete quarters separately from cumulative periods. Include only matching currencies and definitions.

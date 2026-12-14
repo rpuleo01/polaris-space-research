@@ -38,3 +38,7 @@ Sensor assignments expose modality, assignment basis and the number of accepted 
 Verify flying versus planned classifications against the associated target's subject kind and lifecycle status. A sensor–mission pairing or historical-spacecraft label alone does not prove an instrument remains operational. If the target cannot be found, give the supported pairing with status unconfirmed rather than filling the gap from the mission name. Planned deployment quantities are separate from lifecycle replacements.
 
 Use `get_sensor_specifications` for actual accepted values and ranges, filtering by sensor name and optionally metric key or sensor type. Preserve the returned metric, unit, mode, channel and basis. Attribute sensor-family observations at that scope unless spacecraft-specific applicability is established. Ground sampling distance and swath width measure different things; neither alone establishes effective resolution or revisit. Cite the returned source URLs for the observations, without claiming you read the original document when only structured values were available.
+
+For a band-specific threshold explicitly state whether at least one channel or every channel must qualify. A qualifying mode does not prove the entire instrument meets the threshold. Do not add overlapping band populations.
+
+For national access to a sensor or its products check [National capabilities](../polaris-national-capabilities/SKILL.md). A hosted instrument, ground processing contract or operator address alone cannot establish national tasking rights.

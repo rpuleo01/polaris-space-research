@@ -14,3 +14,5 @@ Explain the relationship in business terms. Keep legal ownership, ownership perc
 Treat current relationships separately from historical acquisitions or divestments. Use `get_evidence` for transaction dates, competing accounts or a claim about legal control. Avoid declaring that two names are the same company without identity evidence.
 
 Lead with the group structure or direct answer. A useful table has business, relationship, stake and activity. Cite the child or parent organization and original relationship source when available. If the tool marks a large network as truncated, narrow the branch before calling it a complete group chart.
+
+For indirect control trace each parent link at the requested date. Do not multiply stakes across missing, overlapping or jointly controlled paths. Separate group exposure from direct subsidiary awards.

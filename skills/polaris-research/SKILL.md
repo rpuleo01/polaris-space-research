@@ -21,10 +21,21 @@ The user asked about the space industry. Present the result and its practical me
 
 | User intent | Skill |
 | --- | --- |
+| What changed in a launch or spacecraft forecast over a period? | [Forecast brief](../forecast-brief/SKILL.md) |
+| How reliable is the schedule for a launch provider, vehicle family, or mission? | [Launch diligence](../launch-diligence/SKILL.md) |
+| Which satcom systems or spacecraft use a band, link role, or frequency range? | [Satcom spectrum](../satcom-spectrum/SKILL.md) |
+| Who won the most published awards, and what values can be compared? | [Procurement brief](../procurement-brief/SKILL.md) |
+| What published launch rates or spacecraft costs are comparable? | [Price comparison](../price-comparison/SKILL.md) |
 | Companies by country or market; supplier and product discovery | [Products and markets](../polaris-products-markets/SKILL.md) |
 | Parents, subsidiaries, joint ventures and control | [Organization hierarchy](../polaris-organization-hierarchy/SKILL.md) |
 | Spacecraft, constellations, launch backlog and forecasts | [Spacecraft and missions](../polaris-spacecraft-missions/SKILL.md) |
-| National programs, government capability and budgets | [Government programs](../polaris-government-programs/SKILL.md) |
+| Program directory, participation, linked assets and milestones | [Space program intelligence](../polaris-space-programs/SKILL.md) |
+| Operational access, historical timelines, roles and roadmaps | [National capabilities and timelines](../polaris-national-capabilities/SKILL.md) |
+| Budget lines, funding stages and program allocations | [Government budgets and funding](../polaris-government-budgets/SKILL.md) |
+| Customers, suppliers and commercial partners | [Commercial relationship intelligence](../polaris-commercial-relationships/SKILL.md) |
+| Forecast revisions versus actual delivery | [Deployment history and forecast changes](../polaris-deployment-history/SKILL.md) |
+| Satcom links, bands and GEO positions | [Satellite communications intelligence](../polaris-satellite-communications/SKILL.md) |
+| Published country assessment and cross-domain questions | [Government programs](../polaris-government-programs/SKILL.md) |
 | Company or agency profile, positioning and assessment | [Organization assessment](../polaris-organization-assessment/SKILL.md) |
 | Earth observation fleets, sensors and capabilities | [Remote sensing](../polaris-remote-sensing/SKILL.md) |
 | Government customers, contract awards and procurement | [Contracts and procurement](../polaris-contracts-procurement/SKILL.md) |
@@ -37,6 +48,8 @@ The user asked about the space industry. Present the result and its practical me
 | National strategy, institutions, law and policy alignment | [National posture](../polaris-national-posture/SKILL.md) |
 | Government-to-prime-to-subcontractor relationships | [Subcontract chains](../polaris-subcontract-chains/SKILL.md) |
 | Business-unit or geographic revenue and financial breakdowns | [Financial segments](../polaris-financial-segments/SKILL.md) |
+
+For a named program start with [Space program intelligence](../polaris-space-programs/SKILL.md). For actual access or a roadmap start with [National capabilities and timelines](../polaris-national-capabilities/SKILL.md). Use assessment findings only as supplementary context. Omit budget commentary unless requested.
 
 Load the relevant specialist; combine specialists for questions crossing domains. Use `list_research_domains` if tool coverage is unclear.
 
@@ -62,14 +75,10 @@ For a precise or disputed claim not settled by returned evidence, retrieve `get_
 
 For an unsupported action or private-content request, state the capability limit briefly and describe only actions actually taken. Offer another Polaris connector, administration interface or workflow only when its availability and permissions are established. Keep private exports and credentials out of unsolicited follow-up requests; a clear explanation of the supported scope is a complete answer.
 
-## Research workflows in Claude
+## Comparisons and recent changes
 
-For questions that match these workflows, load the linked skill and use its scope for the first tool call. Use the shared evidence and answer standards above for the final response.
+For a comparison, give the result first, then a table with a clear unit and cutoff. Put material qualifications beside the figure. Report how many records have comparable values when that affects a ranking. Use exact amounts for calculations and round only for display. For partial coverage, describe the observed set and avoid population claims. Distinguish the source date, observation date and retrieval date.
 
-| Question | Workflow |
-| --- | --- |
-| What changed in a launch or spacecraft forecast over a period? | [Forecast brief](../forecast-brief/SKILL.md) |
-| How reliable is the schedule for a launch provider, vehicle family, or mission? | [Launch diligence](../launch-diligence/SKILL.md) |
-| Which satcom systems or spacecraft use a band, link role, or frequency range? | [Satcom spectrum](../satcom-spectrum/SKILL.md) |
-| Who won the most published awards, and what values can be compared? | [Procurement brief](../procurement-brief/SKILL.md) |
-| What published launch rates or spacecraft costs are comparable? | [Price comparison](../price-comparison/SKILL.md) |
+Tool availability varies by connection. Check the exposed tool list or use `list_research_domains` once for unfamiliar topics. Only use a named tool if available.
+
+For prices and delays follow [Spacecraft and missions](../polaris-spacecraft-missions/SKILL.md). For dated revisions follow [Forecast scenarios](../polaris-forecast-scenarios/SKILL.md). For company developments follow [Organization assessment](../polaris-organization-assessment/SKILL.md).

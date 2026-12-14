@@ -16,3 +16,7 @@ Apply the shared answer standard in [Polaris research](../polaris-research/SKILL
 Answer with company, role and relevant offering, plus citations. For “Who are the satcom companies in Belgium?”, lead with the matching names and describe their connectivity role. Do not narrate classification joins or database coverage.
 
 For market size or revenue share, counts of companies or products are not a financial market estimate. Identify the required metric and use supported financial evidence or explain the specific missing business input.
+
+For frequency research use `find_satcom_systems_by_frequency` when available. Distinguish a regulatory filing from a test or operating service. Group overlapping frequency records by system before counting networks. Preserve link role, frequency units and source dates.
+
+For link roles, operating evidence and observed GEO positions use [Satellite communications intelligence](../polaris-satellite-communications/SKILL.md). Compare product specifications only with matching units, test conditions and versions. Keep ranges and unverified limits visible.
