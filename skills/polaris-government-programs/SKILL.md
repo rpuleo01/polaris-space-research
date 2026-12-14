@@ -7,7 +7,7 @@ description: Research national space programs, country roles, capability timelin
 
 Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md).
 
-For named programs and milestones start with [Space program intelligence](../polaris-space-programs/SKILL.md). For access, roles, history and future targets start with [National capabilities and timelines](../polaris-national-capabilities/SKILL.md). For funding use [Government budgets and funding](../polaris-government-budgets/SKILL.md). Omit budget commentary on capability-only requests. The assessment fallback below applies when the specialized tools are unavailable or policy context is needed.
+For named programs and milestones start with Space program intelligence (`polaris-space-programs`). For access, roles, history and future targets start with National capabilities and timelines (`polaris-national-capabilities`). For funding use Government budgets and funding (`polaris-government-budgets`). Omit budget commentary on capability-only requests. The assessment fallback below applies when the specialized tools are unavailable or policy context is needed.
 
 ## Programs, capability history and plans
 

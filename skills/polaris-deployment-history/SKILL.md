@@ -5,7 +5,7 @@ description: Compare historical spacecraft deployment against recorded forecasts
 
 # Deployment history and forecast changes
 
-Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md). Use only tools available in this connection. State any material evidence gap.
+Apply the shared answer standard in Polaris research (`polaris-research`). Use only tools available in this connection. State any material evidence gap.
 
 Resolve the constellation ID. Call `compare_deployment_history` with constellationId, yearStart, yearEnd and, for revisions, changesSince in UTC. Use up to eleven years per call. Distinguish historical individual spacecraft from forecast represented quantities. Show additions, removals and net revisions separately. An item moved between years leaves one year and enters another. No recorded changes before the earliest observation does not establish stability.
 

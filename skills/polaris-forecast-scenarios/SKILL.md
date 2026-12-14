@@ -19,4 +19,4 @@ Explain the implication as analysis grounded in the returned outputs. A model sh
 
 Use `search_forecast_changes` when available. Resolve the constellation, manufacturer or operator first. Filter by the requested recording dates and inspect both old and new values. Follow the cursor for a complete period. Group changes by entity and compare the earliest previous value to the final value. Separate additions, removals, launches, slips and quantity revisions. Moving a deployment to a later year does not necessarily reduce the fleet. State the observation window and flag incomplete history.
 
-Use [Deployment history and forecast changes](../polaris-deployment-history/SKILL.md) to compare dated forecast revisions against historical delivery. Keep the revision date separate from the deployment year.
+Use Deployment history and forecast changes (`polaris-deployment-history`) to compare dated forecast revisions against historical delivery. Keep the revision date separate from the deployment year.

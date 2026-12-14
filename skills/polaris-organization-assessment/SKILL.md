@@ -19,4 +19,4 @@ For precise technical, financial, transaction or disputed claims, retrieve `get_
 
 For a dated brief, resolve the entity and subsidiaries separately. Apply a single observation interval to awards, filings and available forecast changes. Distinguish company announcements from catalog updates. Cite what changed and when, and state which sources lack dated coverage.
 
-For customers, investors and commercial partners follow [Commercial relationship intelligence](../polaris-commercial-relationships/SKILL.md). For a recent change brief align evidence dates across filings, contracts and forecast revisions before attributing a business impact.
+For customers, investors and commercial partners follow Commercial relationship intelligence (`polaris-commercial-relationships`). For a recent change brief align evidence dates across filings, contracts and forecast revisions before attributing a business impact.

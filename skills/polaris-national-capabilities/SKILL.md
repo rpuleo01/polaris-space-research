@@ -5,7 +5,7 @@ description: Trace what a country operated, could access or helped build by year
 
 # National capabilities and timelines
 
-Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md). Use only tools available in this connection. State any material evidence gap.
+Apply the shared answer standard in Polaris research (`polaris-research`). Use only tools available in this connection. State any material evidence gap.
 
 Use `get_national_capabilities` with countryIso2. Start with history to identify the exact capabilityKey. Use that key as capability for comparisons. A partial label may include several functions. Filter by programId only after resolving the program. Use roles to count distinct programs by role. A program can appear under more than one role.
 

@@ -5,7 +5,7 @@ description: Compare government space budgets, agency funding, linked program al
 
 # Government budgets and funding
 
-Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md). Use only tools available in this connection. State any material evidence gap.
+Apply the shared answer standard in Polaris research (`polaris-research`). Use only tools available in this connection. State any material evidence gap.
 
 Use `get_space_budget` by country and fiscal year. Lead with the supported amount, year, currency, stage and scope. Check availableYears before substituting a year and label any substitution. Keep verifiedEnactedHeadlineLines separate from executionHeadline. Retrieve each year of a trend and keep the institutional perimeter constant. Explain available components when a national total is missing. Never invent zero.
 

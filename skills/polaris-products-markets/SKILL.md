@@ -19,4 +19,4 @@ For market size or revenue share, counts of companies or products are not a fina
 
 For frequency research use `find_satcom_systems_by_frequency` when available. Distinguish a regulatory filing from a test or operating service. Group overlapping frequency records by system before counting networks. Preserve link role, frequency units and source dates.
 
-For link roles, operating evidence and observed GEO positions use [Satellite communications intelligence](../polaris-satellite-communications/SKILL.md). Compare product specifications only with matching units, test conditions and versions. Keep ranges and unverified limits visible.
+For link roles, operating evidence and observed GEO positions use Satellite communications intelligence (`polaris-satellite-communications`). Compare product specifications only with matching units, test conditions and versions. Keep ranges and unverified limits visible.

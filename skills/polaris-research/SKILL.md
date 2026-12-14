@@ -29,12 +29,12 @@ The user asked about the space industry. Present the result and its practical me
 | Companies by country or market; supplier and product discovery | [Products and markets](../polaris-products-markets/SKILL.md) |
 | Parents, subsidiaries, joint ventures and control | [Organization hierarchy](../polaris-organization-hierarchy/SKILL.md) |
 | Spacecraft, constellations, launch backlog and forecasts | [Spacecraft and missions](../polaris-spacecraft-missions/SKILL.md) |
-| Program directory, participation, linked assets and milestones | [Space program intelligence](../polaris-space-programs/SKILL.md) |
-| Operational access, historical timelines, roles and roadmaps | [National capabilities and timelines](../polaris-national-capabilities/SKILL.md) |
-| Budget lines, funding stages and program allocations | [Government budgets and funding](../polaris-government-budgets/SKILL.md) |
-| Customers, suppliers and commercial partners | [Commercial relationship intelligence](../polaris-commercial-relationships/SKILL.md) |
-| Forecast revisions versus actual delivery | [Deployment history and forecast changes](../polaris-deployment-history/SKILL.md) |
-| Satcom links, bands and GEO positions | [Satellite communications intelligence](../polaris-satellite-communications/SKILL.md) |
+| Program directory, participation, linked assets and milestones | Space program intelligence (`polaris-space-programs`) |
+| Operational access, historical timelines, roles and roadmaps | National capabilities and timelines (`polaris-national-capabilities`) |
+| Budget lines, funding stages and program allocations | Government budgets and funding (`polaris-government-budgets`) |
+| Customers, suppliers and commercial partners | Commercial relationship intelligence (`polaris-commercial-relationships`) |
+| Forecast revisions versus actual delivery | Deployment history and forecast changes (`polaris-deployment-history`) |
+| Satcom links, bands and GEO positions | Satellite communications intelligence (`polaris-satellite-communications`) |
 | Published country assessment and cross-domain questions | [Government programs](../polaris-government-programs/SKILL.md) |
 | Company or agency profile, positioning and assessment | [Organization assessment](../polaris-organization-assessment/SKILL.md) |
 | Earth observation fleets, sensors and capabilities | [Remote sensing](../polaris-remote-sensing/SKILL.md) |
@@ -49,7 +49,7 @@ The user asked about the space industry. Present the result and its practical me
 | Government-to-prime-to-subcontractor relationships | [Subcontract chains](../polaris-subcontract-chains/SKILL.md) |
 | Business-unit or geographic revenue and financial breakdowns | [Financial segments](../polaris-financial-segments/SKILL.md) |
 
-For a named program start with [Space program intelligence](../polaris-space-programs/SKILL.md). For actual access or a roadmap start with [National capabilities and timelines](../polaris-national-capabilities/SKILL.md). Use assessment findings only as supplementary context. Omit budget commentary unless requested.
+For a named program start with Space program intelligence (`polaris-space-programs`). For actual access or a roadmap start with National capabilities and timelines (`polaris-national-capabilities`). Use assessment findings only as supplementary context. Omit budget commentary unless requested.
 
 Load the relevant specialist; combine specialists for questions crossing domains. Use `list_research_domains` if tool coverage is unclear.
 

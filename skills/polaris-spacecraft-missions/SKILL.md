@@ -25,4 +25,4 @@ When available, use `compare_launch_prices_and_spacecraft_costs` with one kind a
 
 For schedule comparisons use `analyze_launch_schedule_delays` when available. Filter by actual launch dates, compare comparable first recorded windows, and report the full eligible denominator, late share and median days. Zero includes early launches. Exclude unlaunched missions from historical performance. Provider association alone does not establish fault.
 
-For historical delivery versus revised plans use [Deployment history and forecast changes](../polaris-deployment-history/SKILL.md). Never combine an advertised list price, a service transaction and manufacturing cost as like-for-like prices.
+For historical delivery versus revised plans use Deployment history and forecast changes (`polaris-deployment-history`). Never combine an advertised list price, a service transaction and manufacturing cost as like-for-like prices.

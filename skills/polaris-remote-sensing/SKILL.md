@@ -41,4 +41,4 @@ Use `get_sensor_specifications` for actual accepted values and ranges, filtering
 
 For a band-specific threshold explicitly state whether at least one channel or every channel must qualify. A qualifying mode does not prove the entire instrument meets the threshold. Do not add overlapping band populations.
 
-For national access to a sensor or its products check [National capabilities](../polaris-national-capabilities/SKILL.md). A hosted instrument, ground processing contract or operator address alone cannot establish national tasking rights.
+For national access to a sensor or its products check National capabilities (`polaris-national-capabilities`). A hosted instrument, ground processing contract or operator address alone cannot establish national tasking rights.
