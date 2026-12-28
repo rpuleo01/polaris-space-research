@@ -13,7 +13,7 @@ Resolve named suppliers or awarding organizations, then call `search_government_
 
 Answer with customer, supplier, purpose, award date and value when available. Retain the currency and value basis. Distinguish an award or ceiling from obligations, cash outlays, company revenue and remaining backlog. Do not sum a returned page into total government spending or infer an empty order book from no matching awards.
 
-For US federal contracts, the same award can appear in SAM.gov and USAspending. Use the canonical award ID and agency context before combining records. Modifications, subcontract reports and duplicate source listings do not establish additional prime awards. Keep unresolved identities separate.
+For US federal contracts, the same award can appear in both the System for Award Management (SAM) and USAspending. Use the canonical award ID and agency context before combining records. Modifications, subcontract reports and duplicate source listings do not establish additional prime awards. Keep unresolved identities separate.
 
 Use hierarchy research for a corporate group request, but do not silently attribute every subsidiary’s contracts to the parent. Inspect exact supplier relationships and avoid double counting an award with multiple parties.
 
