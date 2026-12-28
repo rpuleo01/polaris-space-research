@@ -7,13 +7,13 @@ description: Research national space programs, country roles, capability timelin
 
 Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md).
 
-For named programs and milestones start with Space program intelligence (`polaris-space-programs`). For access, roles, history and future targets start with National capabilities and timelines (`polaris-national-capabilities`). For funding use Government budgets and funding (`polaris-government-budgets`). Omit budget commentary on capability-only requests. The assessment fallback below applies when the specialized tools are unavailable or policy context is needed.
+For named programs and milestones start with Space program intelligence (`polaris-space-programs`). For access, roles, history and future targets start with National capabilities and timelines (`polaris-national-capabilities`). For funding use Government budgets and funding (`polaris-government-budgets`). Omit budget commentary on capability-only requests. The event summary below is useful when the specialized tools are unavailable.
 
 ## Programs, capability history and plans
 
-For assessment context use `get_government_space_programs` with countryIso2 for a dated country assessment. Use a short keyword for query and retry without it if necessary. The programs array contains selected assessment findings. programCount counts matching findings, including repeated programs. The tool returns at most 50 and has no program offset. Check programsTruncated. The rows array and totalCount describe budget results. fiscalYear selects budget data only. Never infer an inventory, historical status or national absence from this response.
+Use `get_government_space_programs` with countryIso2 to retrieve source-backed capability events. Use a short keyword for query and retry without it if necessary. The programs array contains events, and programCount counts matching events, including repeated programs. The tool returns at most 50 and has no program offset. Check programsTruncated. The rows array and totalCount describe budget results. fiscalYear selects budget data only. Never infer an inventory, historical status or national absence from this response.
 
-For named programs, role comparisons, dates, roadmaps or incomplete findings, look up the country and program in Polaris. When browsing is available and permitted, follow the country and program citations returned by Polaris and inspect the relevant sources. Use the country capability view for the attributed provider and the program history for the subject's milestones. Prefer reviewed corrections and retain the dates of older assessments. Programs and assessments are outside the supported entity types for `get_evidence`. Cite only records actually inspected. If limited to connector data, give supported findings and state the specific gap. Omit funding commentary unless asked.
+For named programs, role comparisons, dates, roadmaps or incomplete findings, check the current Polaris country citation and the returned program citations when browsing is available and permitted. Filter by country and program, follow the canonical program link and inspect the relevant sources. Use the country capability view for the attributed provider and the program history for the subject's milestones. Retain event dates and cite the underlying sources. Programs are outside the supported entity types for `get_evidence`. Cite only records actually inspected. If limited to connector data, give supported findings and state the specific gap. Omit funding commentary unless asked.
 
 ### What the country can do
 
@@ -35,7 +35,7 @@ For budget questions, lead with the figures that can be established. State fisca
 
 Use the returned source interpretation to explain the measure. AE commitments and CP payment appropriations or budgetary liquidations are separate measures; preserve country-specific terminology. Liquidations alone do not certify cash disbursement. Keep multi-year envelopes separate from annual appropriations, and actual expenditure separate from requests and plans. Do not add parent totals and their components, duplicate economic/program breakdowns, or different accounting perimeters. Only the verified headline lines support a reconciled enacted national total; other figures remain useful with their own scope. Keep any conflicting figures explicit until their basis is established.
 
-Cite the relevant line sources and any assessment actually used. If only a portion can be established, answer that portion in a short sentence and state the missing business fact. Keep budget reconciliation mechanics out of the normal answer.
+Cite the relevant line sources and any event sources actually used. If only a portion can be established, answer that portion in a short sentence and state the missing business fact. Keep budget reconciliation mechanics out of the normal answer.
 
 ## Budget trends
 

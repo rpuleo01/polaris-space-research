@@ -5,7 +5,7 @@ description: Find named space programs, participating countries, operators, link
 
 # Space program intelligence
 
-Apply the shared answer standard in Polaris research (`polaris-research`). Use only tools available in this connection. State any material evidence gap.
+Apply the shared answer standard in [Polaris research](../polaris-research/SKILL.md). Use only tools available in this connection. State any material evidence gap.
 
 Use `find_space_programs` with a short name or countryIso2. Narrow by area, type or exact status when useful. The returned totalCount covers distinct matching directory programs. Countries can be participants, customers or hosts. Never equate association with control. Resolve ambiguous names with the country, purpose and dated evidence. Keep international programs under one canonical programId.
 

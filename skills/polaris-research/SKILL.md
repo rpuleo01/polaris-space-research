@@ -21,11 +21,11 @@ The user asked about the space industry. Present the result and its practical me
 
 | User intent | Skill |
 | --- | --- |
-| What changed in a launch or spacecraft forecast over a period? | [Forecast brief](../forecast-brief/SKILL.md) |
-| How reliable is the schedule for a launch provider, vehicle family, or mission? | [Launch diligence](../launch-diligence/SKILL.md) |
-| Which satcom systems or spacecraft use a band, link role, or frequency range? | [Satcom spectrum](../satcom-spectrum/SKILL.md) |
-| Who won the most published awards, and what values can be compared? | [Procurement brief](../procurement-brief/SKILL.md) |
-| What published launch rates or spacecraft costs are comparable? | [Price comparison](../price-comparison/SKILL.md) |
+| What changed in spacecraft and launch forecasts? | [Forecast brief](../forecast-brief/SKILL.md) |
+| How often did a launch provider or vehicle miss its schedule? | [Launch diligence](../launch-diligence/SKILL.md) |
+| Which operators have documented frequencies or link roles? | [Satcom spectrum](../satcom-spectrum/SKILL.md) |
+| Who won the most government awards by count or value? | [Procurement brief](../procurement-brief/SKILL.md) |
+| What launch rates or spacecraft costs are comparable? | [Price comparison](../price-comparison/SKILL.md) |
 | Companies by country or market; supplier and product discovery | [Products and markets](../polaris-products-markets/SKILL.md) |
 | Parents, subsidiaries, joint ventures and control | [Organization hierarchy](../polaris-organization-hierarchy/SKILL.md) |
 | Spacecraft, constellations, launch backlog and forecasts | [Spacecraft and missions](../polaris-spacecraft-missions/SKILL.md) |
@@ -34,7 +34,7 @@ The user asked about the space industry. Present the result and its practical me
 | Budget lines, funding stages and program allocations | Government budgets and funding (`polaris-government-budgets`) |
 | Customers, suppliers and commercial partners | Commercial relationship intelligence (`polaris-commercial-relationships`) |
 | Forecast revisions versus actual delivery | Deployment history and forecast changes (`polaris-deployment-history`) |
-| Satcom links, bands and GEO positions | Satellite communications intelligence (`polaris-satellite-communications`) |
+| Satellite service markets, subscriber counts, performance and orbital positions | Satellite communications intelligence (`polaris-satellite-communications`) |
 | Published country assessment and cross-domain questions | [Government programs](../polaris-government-programs/SKILL.md) |
 | Company or agency profile, positioning and assessment | [Organization assessment](../polaris-organization-assessment/SKILL.md) |
 | Earth observation fleets, sensors and capabilities | [Remote sensing](../polaris-remote-sensing/SKILL.md) |
@@ -79,6 +79,6 @@ For an unsupported action or private-content request, state the capability limit
 
 For a comparison, give the result first, then a table with a clear unit and cutoff. Put material qualifications beside the figure. Report how many records have comparable values when that affects a ranking. Use exact amounts for calculations and round only for display. For partial coverage, describe the observed set and avoid population claims. Distinguish the source date, observation date and retrieval date.
 
-Tool availability varies by connection. Check the exposed tool list or use `list_research_domains` once for unfamiliar topics. Only use a named tool if available.
+Tool availability varies by connection. Check the exposed tool list or use `list_research_domains` once for unfamiliar topics. Only use a named tool if available. Present comparisons in a concise text table.
 
-For prices and delays follow [Spacecraft and missions](../polaris-spacecraft-missions/SKILL.md). For dated revisions follow [Forecast scenarios](../polaris-forecast-scenarios/SKILL.md). For company developments follow [Organization assessment](../polaris-organization-assessment/SKILL.md).
+For individual spacecraft or mission context follow [Spacecraft and missions](../polaris-spacecraft-missions/SKILL.md). For modeled demand follow [Forecast scenarios](../polaris-forecast-scenarios/SKILL.md). For company developments follow [Organization assessment](../polaris-organization-assessment/SKILL.md).

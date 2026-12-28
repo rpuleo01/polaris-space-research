@@ -1,7 +1,7 @@
 {
   "name": "polaris-space-research",
   "displayName": "Polaris Intelligence Research",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "description": "Trace space programs from funding to milestones, compare national capabilities and satellite fleets, and research suppliers, contracts, launch schedules and prices with sourced Polaris records.",
   "author": {
     "name": "Polaris Intelligence",
@@ -13,5 +13,11 @@
   "supportUrl": "https://www.polarisintelligence.co/about#support",
   "privacyPolicyUrl": "https://www.polarisintelligence.co/privacy",
   "termsOfServiceUrl": "https://www.polarisintelligence.co/terms",
-  "keywords": ["space industry", "satellites", "launch forecasts", "procurement", "market research"]
+  "keywords": [
+    "space industry",
+    "satellites",
+    "launch forecasts",
+    "procurement",
+    "market research"
+  ]
 }

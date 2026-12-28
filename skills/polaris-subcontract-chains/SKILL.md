@@ -9,6 +9,8 @@ Apply the shared answer standard in [Polaris research](../polaris-research/SKILL
 
 Resolve named organizations and use `search_space_subcontracts` with prime, subcontractor, awarding organization or a known prime award ID. For an external award number or PIID, first call `search_government_contracts`, then pass the returned Polaris award UUID as `primeAwardId`. Use [Contracts and procurement](../polaris-contracts-procurement/SKILL.md) for award discovery. Try an established alternative spelling of a technical term if a narrow text search returns nothing; an empty keyword result is not absence of a supplier relationship.
 
+For US federal subcontracts check the parent award, subcontract identifier, reporting period and revision before counting an additional award. A later version may update the same reported action. Keep unresolved parent links out of attributed totals.
+
 Present government customer, prime and subcontractor as different roles. Report date, currency, amount, work description and available parent-award context. Several reports can concern the same relationship or modifications. Record counts are not necessarily counts of independent contracts, and a supplier may itself be a prime elsewhere.
 
 Use returned primeAwards context when available: it provides the public parent amount, value basis and reported outlay separately from subcontract reports. An obligated amount is not an award ceiling; outlays are another measure. Do not omit these available figures merely because a separate text search did not find the parent.
